@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-expo-app@latest . --template blank-typescript --name FashionFactoryApp)",
+      "Bash(npx create-expo-app@latest --help)",
+      "Bash(npx create-expo-app@latest FashionFactoryApp --template blank-typescript --yes)",
+      "Bash(npm cache clean --force)",
+      "Bash(npm install --cache /tmp/npm-cache)",
+      "Bash(npx expo install nativewind tailwindcss react-native-safe-area-context react-native-screens)",
+      "Bash(npm install --save nativewind tailwindcss react-native-safe-area-context react-native-screens --cache /tmp/npm-cache)",
+      "Bash(npm install --save expo-linear-gradient expo-status-bar --cache /tmp/npm-cache)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(npm install --cache /tmp/npm-cache react-dom react-native-web @expo/metro-runtime)",
+      "Bash(npm install --cache /tmp/npm-cache --legacy-peer-deps react-dom react-native-web @expo/metro-runtime)",
+      "Bash(npm install --cache /tmp/npm-cache --legacy-peer-deps babel-preset-expo)",
+      "Bash(curl -s http://localhost:8081)",
+      "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\(''main:'', d.get\\(''main''\\)\\); print\\(''exports keys:'', list\\(d.get\\(''exports'',{}\\).keys\\(\\)\\)[:10]\\)\")",
+      "Bash(node -e \"const p = require\\(''/Users/milonivora/Desktop/Fashion Factory App/node_modules/nativewind/package.json''\\); console.log\\(JSON.stringify\\(Object.keys\\(p.exports || {}\\), null, 2\\)\\); console.log\\(''peerDeps:'', JSON.stringify\\(p.peerDependencies, null, 2\\)\\)\")",
+      "Bash(node -e \":*)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:8081/index.ts.bundle?platform=web)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:5173)",
+      "Bash(open http://localhost:5173)",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); mcps=d.get\\(''mcpServers'',{}\\); [print\\(k,''->'',v.get\\(''command'',''''\\) or v.get\\(''url'',''''\\)\\) for k,v in mcps.items\\(\\)]\")",
+      "Bash(python3 -m json.tool)",
+      "Bash(python3 -c \":*)",
+      "Bash(# Check if any figma plugin/MCP is installed \\(not just in the install-counts cache\\) ls ~/.claude/plugins/ ls ~/.claude/extensions/ || echo \"\"no extensions dir\"\" # Check settings.json for MCP servers cat ~/.claude/settings.json)"
+    ]
+  }
+}
